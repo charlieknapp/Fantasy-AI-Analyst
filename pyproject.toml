@@ -1,7 +1,7 @@
 [project]
 name = "ff-analyst"
 version = "0.1.0"
-description = "Add your description here"
+description = "An AI assistant for my ESPN fantasy football league. Ask it about league history (trades, waivers, drafts, matchups) or get stat-backed start/sit, waiver and trade advice. Built with Claude tool use, DuckDB, MCP and evals, and used by real leaguemates through Discord."
 readme = "README.md"
 authors = [
     { name = "Charlie Knapp", email = "150851254+charlieknapp@users.noreply.github.com" }
@@ -18,3 +18,9 @@ ff-analyst = "ff_analyst:main"
 [build-system]
 requires = ["uv_build>=0.13.17,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
