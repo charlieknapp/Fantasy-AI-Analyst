@@ -12,7 +12,7 @@ It pulls ESPN league data and NFL stats into DuckDB, exposes them to a Claude ag
 The point of the project is to practice forward-deployed engineering skills: integrating a messy unofficial API, SQL, agents with tool use, evals, MCP and deploying to real users. Favor clear, explainable code over clever code, because I need to talk through every part in interviews.
 
 ## Current milestone
-**M0: Setup.** Done when one script prints my league's name and current standings.
+**M1: Data pipeline.** Done when one command rebuilds DuckDB with ESPN + nflverse data and 10 league questions are answerable in plain SQL.
 (Update this line whenever a milestone is finished.)
 
 ## Stack
@@ -64,7 +64,7 @@ scripts/          # one-off utilities
 - `uv run pytest` / `uv run ruff check .`
 
 ## Milestones
-- [ ] **M0 Setup:** repo, uv, .env, CLAUDE.md; a script prints league name and standings
+- [x] **M0 Setup:** repo, uv, .env, CLAUDE.md; a script prints league name and standings
 - [ ] **M1 Data pipeline:** ESPN teams, rosters, matchups, transactions, draft (all available seasons) + nflverse weekly stats, snaps, injuries, schedule; ESPN to nflverse player ID matching; one-command DuckDB refresh; 10 league questions answerable in plain SQL
 - [ ] **M2 History assistant:** agent with tools for transactions, trades, draft picks, matchups, standings and team/player lookups; CLI chat answers multi-step questions like "who did best from trades this year?"
 - [ ] **M3 Advice tools:** stat functions (recent form, usage, opponent strength, projections) and start/sit, waiver and trade tools that return cited evidence; no lookahead
