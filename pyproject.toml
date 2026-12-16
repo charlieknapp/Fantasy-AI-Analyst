@@ -1,0 +1,20 @@
+[project]
+name = "ff-analyst"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Charlie Knapp", email = "150851254+charlieknapp@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "espn-api>=1.0.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ff-analyst = "ff_analyst:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
